@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T12:52:49Z",
+    "generated_at": "2026-11-29T22:27:04Z",
     "start_date": "2026-11-29",
     "end_date": "2027-05-27",
     "days": 180,
@@ -412,7 +412,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 90850,
+    "total_available_slots": 90844,
     "available_days": 180,
     "available_units": 461
   },
@@ -1133,7 +1133,7 @@
     },
     {
       "date": "2026-11-29",
-      "available_slots": 90850,
+      "available_slots": 90844,
       "available_units": 461,
       "available_days": 180
     }
@@ -38235,7 +38235,7 @@
         "PageTitle": null,
         "ResourceName": "2",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -81932,7 +81932,7 @@
         "PageTitle": null,
         "ResourceName": "Y6",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -85756,7 +85756,7 @@
         "PageTitle": null,
         "ResourceName": "Y6",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -157423,7 +157423,7 @@
         "PageTitle": null,
         "ResourceName": "730",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Riding Mountain - Wasagaming",
@@ -161247,7 +161247,7 @@
         "PageTitle": null,
         "ResourceName": "730",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Riding Mountain - Wasagaming",
@@ -178008,7 +178008,7 @@
         "PageTitle": null,
         "ResourceName": "RC02",
         "Type": "Rustic Cabin",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Backcountry",
