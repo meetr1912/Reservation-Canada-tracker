@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T02:22:33Z",
+    "generated_at": "2026-12-05T12:52:40Z",
     "start_date": "2026-12-05",
     "end_date": "2027-06-02",
     "days": 180,
@@ -402,7 +402,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 89150,
+    "total_available_slots": 89146,
     "available_days": 180,
     "available_units": 461
   },
@@ -1123,7 +1123,7 @@
     },
     {
       "date": "2026-12-05",
-      "available_slots": 89150,
+      "available_slots": 89146,
       "available_units": 461,
       "available_days": 180
     }
@@ -109208,7 +109208,7 @@
         "PageTitle": null,
         "ResourceName": "R-F3",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -112983,7 +112983,7 @@
         "PageTitle": null,
         "ResourceName": "R-F3",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -304094,7 +304094,7 @@
         "PageTitle": null,
         "ResourceName": "RC02",
         "Type": "Rustic Cabin",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Backcountry",
@@ -307869,7 +307869,7 @@
         "PageTitle": null,
         "ResourceName": "RC02",
         "Type": "Rustic Cabin",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Backcountry",
