@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T04:42:56Z",
+    "generated_at": "2026-12-06T16:48:14Z",
     "start_date": "2026-12-06",
     "end_date": "2027-06-03",
     "days": 180,
@@ -402,7 +402,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 89090,
+    "total_available_slots": 89087,
     "available_days": 180,
     "available_units": 461
   },
@@ -1123,7 +1123,7 @@
     },
     {
       "date": "2026-12-06",
-      "available_slots": 89090,
+      "available_slots": 89087,
       "available_units": 461,
       "available_days": 180
     }
@@ -9777,7 +9777,7 @@
         "PageTitle": null,
         "ResourceName": "Y4",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -118643,7 +118643,7 @@
         "PageTitle": null,
         "ResourceName": "Y6",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -122418,7 +122418,7 @@
         "PageTitle": null,
         "ResourceName": "Y6",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -223144,7 +223144,7 @@
         "PageTitle": null,
         "ResourceName": "Yurt",
         "Type": "Yurt",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Riding Mountain - Wasagaming",
@@ -226919,7 +226919,7 @@
         "PageTitle": null,
         "ResourceName": "Yurt",
         "Type": "Yurt",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Riding Mountain - Wasagaming",
@@ -313387,7 +313387,7 @@
         "PageTitle": null,
         "ResourceName": "8",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -317162,7 +317162,7 @@
         "PageTitle": null,
         "ResourceName": "8",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
