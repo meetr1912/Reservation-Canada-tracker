@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T10:16:28Z",
+    "generated_at": "2026-12-18T17:07:49Z",
     "start_date": "2026-12-18",
     "end_date": "2027-06-15",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 84608,
+    "total_available_slots": 84604,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-18",
-      "available_slots": 84608,
+      "available_slots": 84604,
       "available_units": 461,
       "available_days": 180
     }
@@ -39998,7 +39998,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -41258,7 +41258,7 @@
         "PageTitle": null,
         "ResourceName": "R-F6",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -43773,7 +43773,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -45033,7 +45033,7 @@
         "PageTitle": null,
         "ResourceName": "R-F6",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -47548,7 +47548,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -55105,7 +55105,7 @@
         "PageTitle": null,
         "ResourceName": "O74",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -347194,7 +347194,7 @@
         "PageTitle": null,
         "ResourceName": "10",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -350969,7 +350969,7 @@
         "PageTitle": null,
         "ResourceName": "10",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
