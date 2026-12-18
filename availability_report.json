@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T03:05:11Z",
+    "generated_at": "2026-12-18T10:16:28Z",
     "start_date": "2026-12-18",
     "end_date": "2027-06-15",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 84606,
+    "total_available_slots": 84608,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-18",
-      "available_slots": 84606,
+      "available_slots": 84608,
       "available_units": 461,
       "available_days": 180
     }
@@ -130416,7 +130416,7 @@
         "PageTitle": null,
         "ResourceName": "RC01",
         "Type": "Rustic Cabin",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Backcountry",
@@ -268045,7 +268045,7 @@
         "PageTitle": null,
         "ResourceName": "5",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -271820,7 +271820,7 @@
         "PageTitle": null,
         "ResourceName": "5",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -275595,7 +275595,7 @@
         "PageTitle": null,
         "ResourceName": "5",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
