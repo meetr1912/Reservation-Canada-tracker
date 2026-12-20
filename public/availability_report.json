@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T02:46:01Z",
+    "generated_at": "2026-12-20T09:56:17Z",
     "start_date": "2026-12-20",
     "end_date": "2027-06-17",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 84470,
+    "total_available_slots": 84468,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-20",
-      "available_slots": 84470,
+      "available_slots": 84468,
       "available_units": 461,
       "available_days": 180
     }
@@ -7458,7 +7458,7 @@
         "PageTitle": null,
         "ResourceName": "12",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -11233,7 +11233,7 @@
         "PageTitle": null,
         "ResourceName": "12",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
