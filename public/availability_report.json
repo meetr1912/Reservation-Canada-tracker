@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T03:59:07Z",
+    "generated_at": "2026-12-23T11:08:33Z",
     "start_date": "2026-12-23",
     "end_date": "2027-06-20",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 84296,
+    "total_available_slots": 84298,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-23",
-      "available_slots": 84296,
+      "available_slots": 84298,
       "available_units": 461,
       "available_days": 180
     }
@@ -194787,7 +194787,7 @@
         "PageTitle": null,
         "ResourceName": "O75",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -198562,7 +198562,7 @@
         "PageTitle": null,
         "ResourceName": "O75",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Fundy - Headquarters",
