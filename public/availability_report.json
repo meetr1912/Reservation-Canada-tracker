@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T03:48:37Z",
+    "generated_at": "2026-12-25T11:19:56Z",
     "start_date": "2026-12-25",
     "end_date": "2027-06-22",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 83629,
+    "total_available_slots": 83632,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-25",
-      "available_slots": 83629,
+      "available_slots": 83632,
       "available_units": 461,
       "available_days": 180
     }
@@ -46911,7 +46911,7 @@
         "PageTitle": null,
         "ResourceName": "Y8",
         "Type": "Yurt",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -50686,7 +50686,7 @@
         "PageTitle": null,
         "ResourceName": "Y8",
         "Type": "Yurt",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
@@ -54461,7 +54461,7 @@
         "PageTitle": null,
         "ResourceName": "Y8",
         "Type": "Yurt",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Bruce Peninsula - Cyprus Lake",
