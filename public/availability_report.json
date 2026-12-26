@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T03:45:35Z",
+    "generated_at": "2026-12-26T10:49:13Z",
     "start_date": "2026-12-26",
     "end_date": "2027-06-23",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 83583,
+    "total_available_slots": 83585,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-26",
-      "available_slots": 83583,
+      "available_slots": 83585,
       "available_units": 461,
       "available_days": 180
     }
@@ -14770,7 +14770,7 @@
         "PageTitle": null,
         "ResourceName": "R-F1",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -18545,7 +18545,7 @@
         "PageTitle": null,
         "ResourceName": "R-F1",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
