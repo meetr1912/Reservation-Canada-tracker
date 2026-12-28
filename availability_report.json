@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T03:48:18Z",
+    "generated_at": "2026-12-28T12:44:56Z",
     "start_date": "2026-12-28",
     "end_date": "2027-06-25",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 83543,
+    "total_available_slots": 83545,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-28",
-      "available_slots": 83543,
+      "available_slots": 83545,
       "available_units": 461,
       "available_days": 180
     }
@@ -5855,7 +5855,7 @@
         "PageTitle": null,
         "ResourceName": "RC03",
         "Type": "Rustic Cabin",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Fundy - Backcountry",
@@ -9630,7 +9630,7 @@
         "PageTitle": null,
         "ResourceName": "RC03",
         "Type": "Rustic Cabin",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Fundy - Backcountry",
@@ -17348,7 +17348,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -18923,7 +18923,7 @@
         "PageTitle": null,
         "ResourceName": "9",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Prince Albert - Beaver Glen",
@@ -21123,7 +21123,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -22698,7 +22698,7 @@
         "PageTitle": null,
         "ResourceName": "9",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Prince Albert - Beaver Glen",
