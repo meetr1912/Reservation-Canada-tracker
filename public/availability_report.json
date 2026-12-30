@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T01:07:52Z",
+    "generated_at": "2026-12-30T11:32:10Z",
     "start_date": "2026-12-30",
     "end_date": "2027-06-27",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 83492,
+    "total_available_slots": 83491,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-30",
-      "available_slots": 83492,
+      "available_slots": 83491,
       "available_units": 461,
       "available_days": 180
     }
@@ -11023,7 +11023,7 @@
         "PageTitle": null,
         "ResourceName": "R-F13",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "La Mauricie - Rivière-à-la-Pêche",
@@ -222738,7 +222738,7 @@
         "PageTitle": null,
         "ResourceName": "4",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
@@ -226513,7 +226513,7 @@
         "PageTitle": null,
         "ResourceName": "4",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Point Pelee - Camp Henry",
