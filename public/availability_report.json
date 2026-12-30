@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T11:32:10Z",
+    "generated_at": "2026-12-30T18:56:51Z",
     "start_date": "2026-12-30",
     "end_date": "2027-06-27",
     "days": 180,
@@ -381,7 +381,7 @@
       "Trent-Severn Waterway"
     ],
     "errors": [],
-    "total_available_slots": 83491,
+    "total_available_slots": 83489,
     "available_days": 180,
     "available_units": 461
   },
@@ -1102,7 +1102,7 @@
     },
     {
       "date": "2026-12-30",
-      "available_slots": 83491,
+      "available_slots": 83489,
       "available_units": 461,
       "available_days": 180
     }
@@ -8186,7 +8186,7 @@
         "PageTitle": null,
         "ResourceName": "734",
         "Type": "oTENTik",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Riding Mountain - Wasagaming",
@@ -21060,7 +21060,7 @@
         "PageTitle": null,
         "ResourceName": "Y1",
         "Type": "Yurt",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -21123,7 +21123,7 @@
         "PageTitle": null,
         "ResourceName": "O72",
         "Type": "oTENTik",
-        "status": false
+        "status": true
       },
       {
         "ParkName": "Fundy - Headquarters",
@@ -224812,7 +224812,7 @@
         "PageTitle": null,
         "ResourceName": "SH01",
         "Type": "Rustic Cabin",
-        "status": true
+        "status": false
       },
       {
         "ParkName": "Fundy - Chignecto",
